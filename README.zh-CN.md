@@ -8,6 +8,8 @@
 
 <p align="center">基于 <a href="https://github.com/egoist/mygo">MyGo</a> 构建。</p>
 
+<p align="center"><a href="https://mytwig.herosizy.dev/zh/">官网</a> · <a href="https://mytwig.herosizy.dev/docs/zh-cn/">文档</a> · <a href="https://mytwig.herosizy.dev/docs/zh-cn/faq/">常见问题</a> · <a href="https://mytwig.herosizy.dev/zh/changelog/">更新日志</a></p>
+
 <p align="center"><a href="README.md">English</a> | <b>简体中文</b></p>
 
 MyTwig 是一款适用于 macOS、Windows 和 Linux 的桌面 Git 客户端。它用提交图显示仓库的所有分支。你可以用鼠标或键盘暂存、提交、建分支、合并、变基、贮藏和解决冲突。MyTwig 是原生应用，我们用 Go 编写。它不使用 Electron，也不使用我们的任何账号或服务器。
